@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Manrope", sans-serif;
+  --color-ink: #090d1b;
+  --color-panel: #11182a;
+  --color-muted: #9ba7bd;
+  --color-lime: #c6f36b;
+  --color-violet: #8b7cff;
+}
+
+:root { font-family: "DM Sans", sans-serif; color: #f7f8fc; background: #090d1b; font-synthesis: none; text-rendering: optimizeLegibility; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #090d1b; }
+::selection { background: #c6f36b; color: #090d1b; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; }
+.page-grid {
+  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(to bottom, black, transparent 92%);
+}
+.text-gradient { background: linear-gradient(100deg, #c6f36b 5%, #a9e8c8 48%, #9d91ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.glass { background: rgba(17,24,42,.72); border: 1px solid rgba(255,255,255,.09); backdrop-filter: blur(18px); }
+.orb { filter: blur(90px); opacity: .22; pointer-events: none; }
